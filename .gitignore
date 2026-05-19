@@ -1,0 +1,42 @@
+# ── Laravel (PHP) ─────────────────────────────────
+/vendor
+/.env
+/.env.*
+/bootstrap/cache/*.php
+/storage/*.key
+/storage/*.sqlite
+/storage/logs/*.log
+/storage/framework/cache/*
+/storage/framework/views/*
+/storage/framework/sessions/*
+.phpunit.result.cache
+.phpunit.cache
+/Homestead.yaml
+/Homestead.json
+/auth.json
+
+# ── Node / React / Vite ────────────────────────────
+/node_modules
+/yarn.lock
+/public/hot
+/public/build
+/bootstrap/ssr
+
+# ── IDEs & OS ───────────────────────────────────────
+.DS_Store
+/.idea/
+/.vscode/
+/.fleet/
+
+# ── Logs ────────────────────────────────────────────
+npm-debug.log*
+yarn-error.log*
+
+digest.txt
+
+# Generated files
+/public/sitemap.xml
+/public/sitemap*.xml
+codebase.xml
+graph-*.md
+graph-*.txt
